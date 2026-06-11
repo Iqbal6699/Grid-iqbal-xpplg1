@@ -1,0 +1,30 @@
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap: 1rem;
+
+}
+
+.row-2{
+    grid-row: span 2;
+
+}
+
+.col-2{
+    grid-column: span 2;
+
+}
+
+.kotak{
+    background-color: aqua;
+    border: solid 2px black;
+    padding: 5rem;
+    transition: all 1s;
+    
+}
+
+.kotak:hover{
+    background-color: blueviolet;
+    transform: rotate(360deg)scale(2);
+}
